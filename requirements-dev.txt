@@ -1,0 +1,3 @@
+pytest
+httpx
+moto[dynamodb,s3,sns,cognitoidp,iam,sts]

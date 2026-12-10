@@ -1,0 +1,12 @@
+.env*
+infra/.demo-users.json
+infra/.app-secret
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+*.log
