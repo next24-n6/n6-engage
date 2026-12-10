@@ -22,6 +22,26 @@ the full prompt wins on any conflict.
 with no A5 substitute, or a choice that changes the demo story — otherwise use
 the A5 default and log the decision.
 
+## Process conventions (human-requested, added 2026-12-10)
+
+- **Push-gate:** commit locally at the end of every step, but do **not**
+  `git push` yet. Report (A11 template below) + one-line next-step preview,
+  then STOP. Push only after the human explicitly approves (e.g. "pushed" /
+  "go ahead and push" / approving the next step).
+- **Dev audit log:** `docs/DEV_AUDIT_LOG.md` gets one line per meaningful
+  action (not per keystroke) — file created/changed, command run, decision
+  made. Format: `YYYY-MM-DD HH:MM step-N: one-line description`. This is a
+  human-readable build log of *what the assistant did*, separate from the
+  app's own `audit` DynamoDB table (A7), which logs runtime agent/approval
+  events. Append, never rewrite history.
+- **Issue files:** when a bug, CR or feature deviation comes up mid-build,
+  create `docs/issues/<step>-<short-slug>.md` with: Problem, Root cause,
+  Resolution, Files changed. One file per issue, never batched. Index them in
+  `docs/issues/README.md` (one line each).
+- **Tracker:** `BUILD_LOG.md`'s Status table carries a "What it delivers"
+  note per step, filled in *before* starting that step (from the spec) and
+  checked off against what was actually built in the report.
+
 ## Golden rules (never break)
 
 1. **No real data.** Only Step 1 synthetic data. Fictional names, `@n6.example.com`.

@@ -1,22 +1,22 @@
 # BUILD_LOG.md
 
-## Status
+## Status and tracker (what each step delivers)
 
-| Step | Title | Status | Notes |
+| Step | Title | Status | What it delivers |
 |---|---|---|---|
-| 0 | Workspace, rules file, AWS probe | ✅ done | See report; all 24 probes OK |
-| 1 | Synthetic data | ⬜ not started | |
-| 2 | AWS foundation + app shell + sign-in | ⬜ not started | |
-| 3 | Lane A: source data pipeline + quality gate | ⬜ not started | |
-| 4 | Agent platform (AgentCore+Strands+guardrails+tools+memory) | ⬜ not started | |
-| 5 | Profile + matching slice, end to end | ⬜ not started | |
-| 6 | Participation slice + workflow engine | ⬜ not started | |
-| 7 | Recognition + two-step approval | ⬜ not started | |
-| 8 | Engagement view, fairness, side-by-side, replay | ⬜ not started | |
-| 9 | Audit lake, reconciliation, AI value, learning loop | ⬜ not started | |
-| 10 | Observability, evaluation, failure drills | ⬜ not started | |
-| 11 | Deploy, demo reset, deliverable docs | ⬜ not started | |
-| 12 | Stretch: agent-to-agent intros | ⬜ not started (only on explicit request) | |
+| 0 | Workspace, rules file, AWS probe | ✅ done | Repo scaffold (A6), CLAUDE.md/BUILD_LOG.md/CAPABILITIES.md/ARCHITECTURE_AS_BUILT.md, `scripts/probe_aws.py` (24/24 OK), `n6/config.py`, venv, frontend builds. Pushed to `next24-n6/n6-engage` main. |
+| 1 | Synthetic data | 🔄 in progress | `data/generate.py --seed 24` → `data/synthetic/`: 60-skill/30-interest taxonomy, 12 teams/6 leads, 120 fictional profiles (messy bios, consent mix, mentoring prefs, shifts), HRIS skills + restricted work-arrangement sources, 14+ activities, ~3500 participation events over 8 weeks (gaming actors, messy rows, stale week_08), baseline recognition with injected office bias, `engagement-rules.yaml`, 5 KB markdown docs + learning catalog, `golden.json`/`twins.json`/`behaviour.yaml` eval assets, hard-coded demo cast (Priya/Arjun/Rahul/Kavya/Amit/Sneha/Meera), `data/validate.py`, `DATA_CARD.md`. Tests: determinism, distribution counts, parity/bias bounds, demo-cast assertions. |
+| 2 | AWS foundation + app shell + sign-in | ⬜ not started | `infra/setup_infra.py` (S3, all A7 DynamoDB tables, Cognito pool+groups+demo users, IAM agent role, SNS topics), `infra/teardown.py`, `n6/auth.py` + `n6/policy.py`, FastAPI `backend/main.py` + `routers/auth.py` serving the React shell with role-based nav and placeholder pages per persona. |
+| 3 | Lane A: source data pipeline + quality gate | ⬜ not started | `pipeline/` (ingest → standardise → clean+mask → quality gate → curate), writes the only `observed` data, live-event ingestion path, data-owner pipeline page. |
+| 4 | Agent platform (AgentCore+Strands+guardrails+tools+memory) | ⬜ not started | Guardrail, KB (or fallback index), Memory, skills, deterministic+data/knowledge/web tools behind an authorization wrapper, `agents/engage/main.py` (ping action), `infra/deploy_agent.py`, `n6/agent_client.py`. |
+| 5 | Profile + matching slice, end to end | ⬜ not started | Normaliser, AI cache, `understand_profile`/`match`/`ask` actions, verify layer, Profile & Connections pages — Priya→Arjun demo beat working end to end against the deployed agent. |
+| 6 | Participation slice + workflow engine | ⬜ not started | Activities, join/answer/session/challenge/propose-initiative actions, "For you this week", weekly digest, First-90-days quest, `n6/workflow.py` (Step Functions substitute) + asyncio scheduler. |
+| 7 | Recognition + two-step approval | ⬜ not started | `recognition_cycle` workflow, Recognition Agent drafts, Pending-approvals UI, `n6/feed_service.py` (only writer of `feed`), full approval state machine tests. |
+| 8 | Engagement view, fairness, side-by-side, replay | ⬜ not started | My-engagement page, `n6/fairness.py`, HR fairness view, side-by-side (Priya vs Arjun etc.), decision replay from `audit`. |
+| 9 | Audit lake, reconciliation, AI value, learning loop | ⬜ not started | Audit export job, reconciliation job, AI-value/holdout comparison, cost ledger, ROI budget cap enforcement, weight-proposal learning loop with sign-off gate. |
+| 10 | Observability, evaluation, failure drills | ⬜ not started | CloudWatch namespace/alarms/dashboard, ADOT spans, `scripts/evaluate.py` release gate, fault-injection drills, hardening (rate limits, escaping, secret scan). |
+| 11 | Deploy, demo reset, deliverable docs | ⬜ not started | systemd deploy, `scripts/reset_demo.py`, `DEMO.md`/`RECOMMENDATION.md`/`RESULTS.md`/`ARCHITECTURE_AS_BUILT.md` final/`SCALABILITY.md`/`PITCH_OUTLINE.md`/`README.md`. |
+| 12 | Stretch: agent-to-agent intros | ⬜ not started (only on explicit "do Step 12") | Personal agent template, A2A negotiation protocol, intro accept/decline flow. |
 
 ## Decisions
 
