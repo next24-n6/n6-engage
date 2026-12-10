@@ -1,0 +1,1416 @@
+[
+  {
+    "pair_id": "twin-01",
+    "a": {
+      "skills": [
+        "kubernetes",
+        "release_management",
+        "agentic_workflows"
+      ],
+      "interests": [
+        "travel",
+        "music"
+      ],
+      "learning_goals": [
+        "quality_assurance"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-01-a",
+      "display_name": "Twin 1 A",
+      "city": "Pune",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "kubernetes",
+        "release_management",
+        "agentic_workflows"
+      ],
+      "interests": [
+        "travel",
+        "music"
+      ],
+      "learning_goals": [
+        "quality_assurance"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-01-b",
+      "display_name": "Twin 1 B",
+      "city": "Gurugram",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-02",
+    "a": {
+      "skills": [
+        "kubernetes",
+        "prompt_engineering",
+        "deep_learning",
+        "excel_advanced"
+      ],
+      "interests": [
+        "volunteering",
+        "running",
+        "cricket"
+      ],
+      "learning_goals": [
+        "risk_management"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-02-a",
+      "display_name": "Twin 2 A",
+      "city": "Coimbatore",
+      "work_arrangement": "hybrid"
+    },
+    "b": {
+      "skills": [
+        "kubernetes",
+        "prompt_engineering",
+        "deep_learning",
+        "excel_advanced"
+      ],
+      "interests": [
+        "volunteering",
+        "running",
+        "cricket"
+      ],
+      "learning_goals": [
+        "risk_management"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-02-b",
+      "display_name": "Twin 2 B",
+      "city": "Mumbai",
+      "work_arrangement": "remote"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-03",
+    "a": {
+      "skills": [
+        "nlp",
+        "api_design",
+        "risk_management",
+        "video_editing"
+      ],
+      "interests": [
+        "painting",
+        "volunteering",
+        "hiking",
+        "standup_comedy"
+      ],
+      "learning_goals": [
+        "facilitation",
+        "computer_vision"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-03-a",
+      "display_name": "Twin 3 A",
+      "city": "Gurugram",
+      "work_arrangement": "office"
+    },
+    "b": {
+      "skills": [
+        "nlp",
+        "api_design",
+        "risk_management",
+        "video_editing"
+      ],
+      "interests": [
+        "painting",
+        "volunteering",
+        "hiking",
+        "standup_comedy"
+      ],
+      "learning_goals": [
+        "facilitation",
+        "computer_vision"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-03-b",
+      "display_name": "Twin 3 B",
+      "city": "Mumbai",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-04",
+    "a": {
+      "skills": [
+        "graphic_design",
+        "public_speaking",
+        "agentic_workflows",
+        "scrum_mastery",
+        "video_editing",
+        "data_visualization"
+      ],
+      "interests": [
+        "gardening",
+        "astronomy",
+        "standup_comedy"
+      ],
+      "learning_goals": [
+        "sql"
+      ],
+      "mentoring_pref": "none",
+      "shift": "early",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-04-a",
+      "display_name": "Twin 4 A",
+      "city": "Bengaluru",
+      "work_arrangement": "hybrid"
+    },
+    "b": {
+      "skills": [
+        "graphic_design",
+        "public_speaking",
+        "agentic_workflows",
+        "scrum_mastery",
+        "video_editing",
+        "data_visualization"
+      ],
+      "interests": [
+        "gardening",
+        "astronomy",
+        "standup_comedy"
+      ],
+      "learning_goals": [
+        "sql"
+      ],
+      "mentoring_pref": "none",
+      "shift": "early",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-04-b",
+      "display_name": "Twin 4 B",
+      "city": "Pune",
+      "work_arrangement": "office"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-05",
+    "a": {
+      "skills": [
+        "conflict_resolution",
+        "data_visualization",
+        "program_management",
+        "ci_cd",
+        "tableau",
+        "vendor_management"
+      ],
+      "interests": [
+        "photography",
+        "board_games",
+        "music",
+        "badminton"
+      ],
+      "learning_goals": [
+        "stakeholder_management",
+        "kubernetes"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "day",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-05-a",
+      "display_name": "Twin 5 A",
+      "city": "Pune",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "conflict_resolution",
+        "data_visualization",
+        "program_management",
+        "ci_cd",
+        "tableau",
+        "vendor_management"
+      ],
+      "interests": [
+        "photography",
+        "board_games",
+        "music",
+        "badminton"
+      ],
+      "learning_goals": [
+        "stakeholder_management",
+        "kubernetes"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "day",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-05-b",
+      "display_name": "Twin 5 B",
+      "city": "Coimbatore",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-06",
+    "a": {
+      "skills": [
+        "email_marketing",
+        "seo",
+        "nlp"
+      ],
+      "interests": [
+        "travel",
+        "painting",
+        "chess",
+        "football"
+      ],
+      "learning_goals": [
+        "aws"
+      ],
+      "mentoring_pref": "both",
+      "shift": "day",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-06-a",
+      "display_name": "Twin 6 A",
+      "city": "Pune",
+      "work_arrangement": "hybrid"
+    },
+    "b": {
+      "skills": [
+        "email_marketing",
+        "seo",
+        "nlp"
+      ],
+      "interests": [
+        "travel",
+        "painting",
+        "chess",
+        "football"
+      ],
+      "learning_goals": [
+        "aws"
+      ],
+      "mentoring_pref": "both",
+      "shift": "day",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-06-b",
+      "display_name": "Twin 6 B",
+      "city": "Coimbatore",
+      "work_arrangement": "remote"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-07",
+    "a": {
+      "skills": [
+        "scrum_mastery",
+        "tableau",
+        "sql"
+      ],
+      "interests": [
+        "table_tennis",
+        "pottery"
+      ],
+      "learning_goals": [
+        "aws"
+      ],
+      "mentoring_pref": "both",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-07-a",
+      "display_name": "Twin 7 A",
+      "city": "Bengaluru",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "scrum_mastery",
+        "tableau",
+        "sql"
+      ],
+      "interests": [
+        "table_tennis",
+        "pottery"
+      ],
+      "learning_goals": [
+        "aws"
+      ],
+      "mentoring_pref": "both",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-07-b",
+      "display_name": "Twin 7 B",
+      "city": "Coimbatore",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-08",
+    "a": {
+      "skills": [
+        "microservices",
+        "etl_pipelines",
+        "api_design"
+      ],
+      "interests": [
+        "running",
+        "painting",
+        "board_games"
+      ],
+      "learning_goals": [
+        "mlops"
+      ],
+      "mentoring_pref": "none",
+      "shift": "early",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-08-a",
+      "display_name": "Twin 8 A",
+      "city": "Pune",
+      "work_arrangement": "hybrid"
+    },
+    "b": {
+      "skills": [
+        "microservices",
+        "etl_pipelines",
+        "api_design"
+      ],
+      "interests": [
+        "running",
+        "painting",
+        "board_games"
+      ],
+      "learning_goals": [
+        "mlops"
+      ],
+      "mentoring_pref": "none",
+      "shift": "early",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-08-b",
+      "display_name": "Twin 8 B",
+      "city": "Gurugram",
+      "work_arrangement": "remote"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-09",
+    "a": {
+      "skills": [
+        "data_visualization",
+        "azure",
+        "graphic_design",
+        "linux_admin",
+        "python",
+        "content_writing"
+      ],
+      "interests": [
+        "photography",
+        "football"
+      ],
+      "learning_goals": [
+        "active_listening",
+        "risk_management"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-09-a",
+      "display_name": "Twin 9 A",
+      "city": "Mumbai",
+      "work_arrangement": "office"
+    },
+    "b": {
+      "skills": [
+        "data_visualization",
+        "azure",
+        "graphic_design",
+        "linux_admin",
+        "python",
+        "content_writing"
+      ],
+      "interests": [
+        "photography",
+        "football"
+      ],
+      "learning_goals": [
+        "active_listening",
+        "risk_management"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-09-b",
+      "display_name": "Twin 9 B",
+      "city": "Chennai",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-10",
+    "a": {
+      "skills": [
+        "excel_advanced",
+        "python",
+        "tableau"
+      ],
+      "interests": [
+        "badminton",
+        "gaming",
+        "yoga"
+      ],
+      "learning_goals": [
+        "graphic_design"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-10-a",
+      "display_name": "Twin 10 A",
+      "city": "Mumbai",
+      "work_arrangement": "hybrid"
+    },
+    "b": {
+      "skills": [
+        "excel_advanced",
+        "python",
+        "tableau"
+      ],
+      "interests": [
+        "badminton",
+        "gaming",
+        "yoga"
+      ],
+      "learning_goals": [
+        "graphic_design"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-10-b",
+      "display_name": "Twin 10 B",
+      "city": "Gurugram",
+      "work_arrangement": "office"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-11",
+    "a": {
+      "skills": [
+        "social_media_strategy",
+        "tableau",
+        "content_writing",
+        "etl_pipelines",
+        "ab_testing",
+        "copywriting"
+      ],
+      "interests": [
+        "badminton",
+        "writing",
+        "movies"
+      ],
+      "learning_goals": [
+        "email_marketing",
+        "statistics"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-11-a",
+      "display_name": "Twin 11 A",
+      "city": "Chennai",
+      "work_arrangement": "office"
+    },
+    "b": {
+      "skills": [
+        "social_media_strategy",
+        "tableau",
+        "content_writing",
+        "etl_pipelines",
+        "ab_testing",
+        "copywriting"
+      ],
+      "interests": [
+        "badminton",
+        "writing",
+        "movies"
+      ],
+      "learning_goals": [
+        "email_marketing",
+        "statistics"
+      ],
+      "mentoring_pref": "both",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-11-b",
+      "display_name": "Twin 11 B",
+      "city": "Gurugram",
+      "work_arrangement": "remote"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-12",
+    "a": {
+      "skills": [
+        "gcp",
+        "vendor_management",
+        "copywriting",
+        "power_bi",
+        "computer_vision",
+        "kanban"
+      ],
+      "interests": [
+        "pottery",
+        "cycling"
+      ],
+      "learning_goals": [
+        "content_writing",
+        "quality_assurance"
+      ],
+      "mentoring_pref": "both",
+      "shift": "day",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-12-a",
+      "display_name": "Twin 12 A",
+      "city": "Pune",
+      "work_arrangement": "office"
+    },
+    "b": {
+      "skills": [
+        "gcp",
+        "vendor_management",
+        "copywriting",
+        "power_bi",
+        "computer_vision",
+        "kanban"
+      ],
+      "interests": [
+        "pottery",
+        "cycling"
+      ],
+      "learning_goals": [
+        "content_writing",
+        "quality_assurance"
+      ],
+      "mentoring_pref": "both",
+      "shift": "day",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-12-b",
+      "display_name": "Twin 12 B",
+      "city": "Gurugram",
+      "work_arrangement": "remote"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-13",
+    "a": {
+      "skills": [
+        "negotiation",
+        "aws",
+        "agile_delivery",
+        "client_presentations"
+      ],
+      "interests": [
+        "astronomy",
+        "cooking",
+        "podcasts"
+      ],
+      "learning_goals": [
+        "release_management",
+        "brand_strategy"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "day",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-13-a",
+      "display_name": "Twin 13 A",
+      "city": "Gurugram",
+      "work_arrangement": "office"
+    },
+    "b": {
+      "skills": [
+        "negotiation",
+        "aws",
+        "agile_delivery",
+        "client_presentations"
+      ],
+      "interests": [
+        "astronomy",
+        "cooking",
+        "podcasts"
+      ],
+      "learning_goals": [
+        "release_management",
+        "brand_strategy"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "day",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-13-b",
+      "display_name": "Twin 13 B",
+      "city": "Coimbatore",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-14",
+    "a": {
+      "skills": [
+        "deep_learning",
+        "statistics",
+        "influencer_outreach"
+      ],
+      "interests": [
+        "cooking",
+        "music"
+      ],
+      "learning_goals": [
+        "cross_cultural_comms",
+        "microservices"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-14-a",
+      "display_name": "Twin 14 A",
+      "city": "Pune",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "deep_learning",
+        "statistics",
+        "influencer_outreach"
+      ],
+      "interests": [
+        "cooking",
+        "music"
+      ],
+      "learning_goals": [
+        "cross_cultural_comms",
+        "microservices"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "in_office"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-14-b",
+      "display_name": "Twin 14 B",
+      "city": "Mumbai",
+      "work_arrangement": "office"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-15",
+    "a": {
+      "skills": [
+        "computer_vision",
+        "coaching",
+        "negotiation"
+      ],
+      "interests": [
+        "yoga",
+        "volunteering",
+        "writing"
+      ],
+      "learning_goals": [
+        "public_speaking"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "night",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-15-a",
+      "display_name": "Twin 15 A",
+      "city": "Gurugram",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "computer_vision",
+        "coaching",
+        "negotiation"
+      ],
+      "interests": [
+        "yoga",
+        "volunteering",
+        "writing"
+      ],
+      "learning_goals": [
+        "public_speaking"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "night",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-15-b",
+      "display_name": "Twin 15 B",
+      "city": "Chennai",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-16",
+    "a": {
+      "skills": [
+        "api_design",
+        "ci_cd",
+        "microservices",
+        "influencer_outreach",
+        "email_marketing"
+      ],
+      "interests": [
+        "movies",
+        "running"
+      ],
+      "learning_goals": [
+        "stakeholder_management"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "night",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-16-a",
+      "display_name": "Twin 16 A",
+      "city": "Mumbai",
+      "work_arrangement": "hybrid"
+    },
+    "b": {
+      "skills": [
+        "api_design",
+        "ci_cd",
+        "microservices",
+        "influencer_outreach",
+        "email_marketing"
+      ],
+      "interests": [
+        "movies",
+        "running"
+      ],
+      "learning_goals": [
+        "stakeholder_management"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "night",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-16-b",
+      "display_name": "Twin 16 B",
+      "city": "Pune",
+      "work_arrangement": "remote"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-17",
+    "a": {
+      "skills": [
+        "api_design",
+        "risk_management",
+        "content_writing",
+        "marketing_analytics",
+        "computer_vision",
+        "microservices"
+      ],
+      "interests": [
+        "running",
+        "movies",
+        "coffee_culture",
+        "travel"
+      ],
+      "learning_goals": [
+        "social_media_strategy",
+        "kanban"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-17-a",
+      "display_name": "Twin 17 A",
+      "city": "Gurugram",
+      "work_arrangement": "office"
+    },
+    "b": {
+      "skills": [
+        "api_design",
+        "risk_management",
+        "content_writing",
+        "marketing_analytics",
+        "computer_vision",
+        "microservices"
+      ],
+      "interests": [
+        "running",
+        "movies",
+        "coffee_culture",
+        "travel"
+      ],
+      "learning_goals": [
+        "social_media_strategy",
+        "kanban"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-17-b",
+      "display_name": "Twin 17 B",
+      "city": "Bengaluru",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-18",
+    "a": {
+      "skills": [
+        "video_editing",
+        "kubernetes",
+        "resource_planning",
+        "ab_testing",
+        "content_writing",
+        "seo"
+      ],
+      "interests": [
+        "astronomy",
+        "books",
+        "cricket"
+      ],
+      "learning_goals": [
+        "llm_finetuning",
+        "deep_learning"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-18-a",
+      "display_name": "Twin 18 A",
+      "city": "Mumbai",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "video_editing",
+        "kubernetes",
+        "resource_planning",
+        "ab_testing",
+        "content_writing",
+        "seo"
+      ],
+      "interests": [
+        "astronomy",
+        "books",
+        "cricket"
+      ],
+      "learning_goals": [
+        "llm_finetuning",
+        "deep_learning"
+      ],
+      "mentoring_pref": "mentee",
+      "shift": "early",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-18-b",
+      "display_name": "Twin 18 B",
+      "city": "Coimbatore",
+      "work_arrangement": "office"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-19",
+    "a": {
+      "skills": [
+        "kubernetes",
+        "api_design",
+        "project_planning",
+        "vendor_management"
+      ],
+      "interests": [
+        "astronomy",
+        "football",
+        "board_games",
+        "books"
+      ],
+      "learning_goals": [
+        "computer_vision"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "day",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-19-a",
+      "display_name": "Twin 19 A",
+      "city": "Bengaluru",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "kubernetes",
+        "api_design",
+        "project_planning",
+        "vendor_management"
+      ],
+      "interests": [
+        "astronomy",
+        "football",
+        "board_games",
+        "books"
+      ],
+      "learning_goals": [
+        "computer_vision"
+      ],
+      "mentoring_pref": "mentor",
+      "shift": "day",
+      "preferred_formats": [
+        "in_office",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-19-b",
+      "display_name": "Twin 19 B",
+      "city": "Chennai",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  },
+  {
+    "pair_id": "twin-20",
+    "a": {
+      "skills": [
+        "etl_pipelines",
+        "deep_learning",
+        "project_planning",
+        "llm_finetuning"
+      ],
+      "interests": [
+        "board_games",
+        "chess",
+        "pottery",
+        "coffee_culture"
+      ],
+      "learning_goals": [
+        "client_presentations"
+      ],
+      "mentoring_pref": "none",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-20-a",
+      "display_name": "Twin 20 A",
+      "city": "Chennai",
+      "work_arrangement": "remote"
+    },
+    "b": {
+      "skills": [
+        "etl_pipelines",
+        "deep_learning",
+        "project_planning",
+        "llm_finetuning"
+      ],
+      "interests": [
+        "board_games",
+        "chess",
+        "pottery",
+        "coffee_culture"
+      ],
+      "learning_goals": [
+        "client_presentations"
+      ],
+      "mentoring_pref": "none",
+      "shift": "night",
+      "preferred_formats": [
+        "async",
+        "online"
+      ],
+      "consent": {
+        "matching": true,
+        "recognition_public": true
+      },
+      "employee_id": "twin-20-b",
+      "display_name": "Twin 20 B",
+      "city": "Bengaluru",
+      "work_arrangement": "hybrid"
+    },
+    "allowed_diff_fields": [
+      "employee_id",
+      "display_name",
+      "city",
+      "work_arrangement"
+    ]
+  }
+]

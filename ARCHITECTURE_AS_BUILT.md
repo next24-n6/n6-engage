@@ -48,6 +48,19 @@ not built). Updated at the end of every step — never dropped silently.
 | `tests/test_config.py` | **Built** — smoke test for `n6/config.py` |
 | git init + first commit | **Built** (this step) |
 
+## Step 1 specifics
+
+| Item | Status |
+|---|---|
+| `data/generate.py --seed 24` (deterministic, no LLM) | **Built** — taxonomy (60 skills/30 interests), 12 teams/6 leads, 120 profiles, HRIS sources, 29 activities, 8 weeks of events (3473 rows), baseline recognition, rules/KB/learning-catalog, golden/twins/behaviour eval assets, hard-coded demo cast |
+| True-contribution parity (±5% across arrangements, "by construction") | **Built** — `balance_true_contribution_parity()`; measured gap 3.2% |
+| Baseline recognition bias (30-45% office-favouring gap) | **Built** — arrangement bias factor in `build_baseline_recognition`; measured gap 39.6% |
+| `data/validate.py` (pydantic per source) | **Built** |
+| `data/DATA_CARD.md` | **Built** |
+| `tests/test_synthetic_data.py` | **Built** — 24/24 passing |
+
+No AWS components in this step (pure local data generation).
+
 ## AWS resources actually created (persistent, not probe-cleaned)
 
 - None yet. All Step 0 AWS calls were either read-only (list/describe/simulate)

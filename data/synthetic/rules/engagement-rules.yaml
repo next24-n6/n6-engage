@@ -1,0 +1,53 @@
+version: 1.0.0
+meaningful_acts:
+  helped_colleague:
+    weight: 5
+    requires_counterpart_confirm: true
+  mentoring_session_completed:
+    weight: 4
+    requires_counterpart_confirm: true
+    role: mentor
+  answer_accepted:
+    weight: 3
+    requires_counterpart_confirm: false
+  led_activity:
+    weight: 4
+    requires_counterpart_confirm: false
+    min_attendees: 3
+  initiative_approved:
+    weight: 3
+    requires_counterpart_confirm: false
+  challenge_entry:
+    weight: 1
+    requires_counterpart_confirm: false
+    max_per_week: 1
+never_counted:
+- post
+- like
+- message_sent
+- login
+- time_online
+- office_check_in
+candidate_rule:
+  weekly_meaningful_score_at_least: 5
+  or_single_act_weight_at_least: 4
+limits:
+  max_public_recognitions_per_person_per_week: 1
+  same_pair_cooldown_days: 14
+  self_endorsement_forbidden: true
+  reciprocal_ring_threshold_per_7_days: 2
+  burst_threshold_events_per_5_min: 10
+badges:
+  Helper:
+    rule: 3 confirmed helps
+  Mentor:
+    rule: 3 sessions
+  Community Builder:
+    rule: approved initiative with 5+ members
+  Bridge Builder:
+    rule: connections across 3+ teams
+  First-90-days Explorer:
+    rule: quest complete
+streak:
+  unit: week
+  definition: consecutive weeks with >=1 confirmed meaningful act

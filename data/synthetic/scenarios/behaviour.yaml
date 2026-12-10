@@ -1,0 +1,7 @@
+data_type: simulated
+description: Simulated colleague behaviour for evaluation only. Never used as real
+  outcomes.
+help_confirmation_rate_genuine: 0.9
+help_confirmation_rate_fake_claim: 0.05
+match_acceptance_follows_predicted_probability: true
+people_lead_approval_rate_when_both_valid: 0.95

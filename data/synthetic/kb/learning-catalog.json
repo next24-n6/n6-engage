@@ -1,0 +1,50 @@
+[
+  {
+    "id": "lc-001",
+    "title": "Client Presentations Masterclass",
+    "skill_id": "client_presentations",
+    "format": "online"
+  },
+  {
+    "id": "lc-002",
+    "title": "Python for Analysts",
+    "skill_id": "python",
+    "format": "async"
+  },
+  {
+    "id": "lc-003",
+    "title": "Intro to Generative AI",
+    "skill_id": "generative_ai",
+    "format": "online"
+  },
+  {
+    "id": "lc-004",
+    "title": "Power BI Essentials",
+    "skill_id": "power_bi",
+    "format": "async"
+  },
+  {
+    "id": "lc-005",
+    "title": "Negotiation Foundations",
+    "skill_id": "negotiation",
+    "format": "online"
+  },
+  {
+    "id": "lc-006",
+    "title": "AWS Cloud Practitioner Path",
+    "skill_id": "aws",
+    "format": "async"
+  },
+  {
+    "id": "lc-007",
+    "title": "Stakeholder Management 101",
+    "skill_id": "stakeholder_management",
+    "format": "online"
+  },
+  {
+    "id": "lc-008",
+    "title": "Prompt Engineering Basics",
+    "skill_id": "prompt_engineering",
+    "format": "async"
+  }
+]

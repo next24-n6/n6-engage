@@ -1,0 +1,611 @@
+[
+  {
+    "activity_id": "act-group-01",
+    "kind": "interest_group",
+    "title": "Photography Club",
+    "description": "A community for colleagues interested in photography club.",
+    "owner_id": "karan",
+    "formats": [
+      "in_office",
+      "online",
+      "async"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-02",
+    "kind": "interest_group",
+    "title": "Chess Circle",
+    "description": "A community for colleagues interested in chess circle.",
+    "owner_id": "fatima",
+    "formats": [
+      "async",
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-03",
+    "kind": "sme_community",
+    "title": "GenAI Circle",
+    "description": "A community for colleagues interested in genai circle.",
+    "owner_id": "meera",
+    "formats": [
+      "async",
+      "in_office",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-04",
+    "kind": "interest_group",
+    "title": "Client Pitch Craft",
+    "description": "A community for colleagues interested in client pitch craft.",
+    "owner_id": "suresh",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-05",
+    "kind": "sme_community",
+    "title": "Snowflake SMEs",
+    "description": "A community for colleagues interested in snowflake smes.",
+    "owner_id": "fatima",
+    "formats": [
+      "async",
+      "in_office",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-06",
+    "kind": "sme_community",
+    "title": "AWS Builders",
+    "description": "A community for colleagues interested in aws builders.",
+    "owner_id": "vikram",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-07",
+    "kind": "interest_group",
+    "title": "Running Club",
+    "description": "A community for colleagues interested in running club.",
+    "owner_id": "suresh",
+    "formats": [
+      "async",
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-08",
+    "kind": "interest_group",
+    "title": "Book Club",
+    "description": "A community for colleagues interested in book club.",
+    "owner_id": "meera",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-09",
+    "kind": "interest_group",
+    "title": "Cooking Collective",
+    "description": "A community for colleagues interested in cooking collective.",
+    "owner_id": "ritu",
+    "formats": [
+      "async",
+      "in_office",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-10",
+    "kind": "interest_group",
+    "title": "Standup Comedy Night",
+    "description": "A community for colleagues interested in standup comedy night.",
+    "owner_id": "vikram",
+    "formats": [
+      "in_office",
+      "online",
+      "async"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-11",
+    "kind": "interest_group",
+    "title": "Yoga Mornings",
+    "description": "A community for colleagues interested in yoga mornings.",
+    "owner_id": "ritu",
+    "formats": [
+      "in_office",
+      "online",
+      "async"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-12",
+    "kind": "interest_group",
+    "title": "Board Game Night",
+    "description": "A community for colleagues interested in board game night.",
+    "owner_id": "karan",
+    "formats": [
+      "async",
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-13",
+    "kind": "interest_group",
+    "title": "Marketing Minds",
+    "description": "A community for colleagues interested in marketing minds.",
+    "owner_id": "fatima",
+    "formats": [
+      "async",
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-group-14",
+    "kind": "interest_group",
+    "title": "Design Guild",
+    "description": "A community for colleagues interested in design guild.",
+    "owner_id": "vikram",
+    "formats": [
+      "async",
+      "in_office",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "10:00",
+      "duration_min": 45
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-challenge-01",
+    "kind": "momentum_challenge",
+    "title": "Weekly Helper Challenge",
+    "description": "Weekly challenge: weekly helper challenge.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "00:00",
+      "duration_min": 10080
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-challenge-02",
+    "kind": "momentum_challenge",
+    "title": "Async Answer Streak",
+    "description": "Weekly challenge: async answer streak.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "00:00",
+      "duration_min": 10080
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-challenge-03",
+    "kind": "momentum_challenge",
+    "title": "Cross-team Connect Week",
+    "description": "Weekly challenge: cross-team connect week.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "00:00",
+      "duration_min": 10080
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-challenge-04",
+    "kind": "momentum_challenge",
+    "title": "Learning Sprint Challenge",
+    "description": "Weekly challenge: learning sprint challenge.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "weekly",
+      "start_utc": "00:00",
+      "duration_min": 10080
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-mentoring-01",
+    "kind": "mentoring_program",
+    "title": "N6 Mentoring Programme",
+    "description": "Structured 1:1 mentoring across topics and teams.",
+    "owner_id": "meera",
+    "formats": [
+      "online",
+      "async"
+    ],
+    "schedule": {
+      "recurrence": "rolling",
+      "start_utc": null,
+      "duration_min": 30
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-01",
+    "kind": "event",
+    "title": "All-hands Townhall",
+    "description": "Company event: All-hands Townhall.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-02",
+    "kind": "event",
+    "title": "Client Showcase",
+    "description": "Company event: Client Showcase.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-03",
+    "kind": "event",
+    "title": "Leadership AMA",
+    "description": "Company event: Leadership AMA.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-04",
+    "kind": "event",
+    "title": "Diwali Office Mixer",
+    "description": "Company event: Diwali Office Mixer.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-05",
+    "kind": "event",
+    "title": "Quarterly Strategy Day",
+    "description": "Company event: Quarterly Strategy Day.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-06",
+    "kind": "event",
+    "title": "Design Thinking Workshop",
+    "description": "Company event: Design Thinking Workshop.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-07",
+    "kind": "event",
+    "title": "AWS re:Invent Watch Party",
+    "description": "Company event: AWS re:Invent Watch Party.",
+    "owner_id": "nisha",
+    "formats": [
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "04:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-08",
+    "kind": "event",
+    "title": "New Joiner Welcome Breakfast",
+    "description": "Company event: New Joiner Welcome Breakfast.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "online"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "09:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-09",
+    "kind": "event",
+    "title": "Annual Day Celebration",
+    "description": "Company event: Annual Day Celebration.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "09:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  },
+  {
+    "activity_id": "act-event-10",
+    "kind": "event",
+    "title": "Women in Tech Panel",
+    "description": "Company event: Women in Tech Panel.",
+    "owner_id": "nisha",
+    "formats": [
+      "async",
+      "in_office"
+    ],
+    "schedule": {
+      "recurrence": "one_off",
+      "start_utc": "09:00",
+      "duration_min": 90
+    },
+    "status": "active",
+    "approval": {
+      "approved_by": "nisha",
+      "approved_at": "2026-12-01T00:00:00+00:00"
+    }
+  }
+]

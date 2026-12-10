@@ -1,0 +1,122 @@
+[
+  {
+    "id": "photography",
+    "label": "Photography"
+  },
+  {
+    "id": "cricket",
+    "label": "Cricket"
+  },
+  {
+    "id": "chess",
+    "label": "Chess"
+  },
+  {
+    "id": "running",
+    "label": "Running"
+  },
+  {
+    "id": "music",
+    "label": "Music"
+  },
+  {
+    "id": "gaming",
+    "label": "Gaming"
+  },
+  {
+    "id": "books",
+    "label": "Books"
+  },
+  {
+    "id": "yoga",
+    "label": "Yoga"
+  },
+  {
+    "id": "cooking",
+    "label": "Cooking"
+  },
+  {
+    "id": "travel",
+    "label": "Travel"
+  },
+  {
+    "id": "badminton",
+    "label": "Badminton"
+  },
+  {
+    "id": "football",
+    "label": "Football"
+  },
+  {
+    "id": "painting",
+    "label": "Painting"
+  },
+  {
+    "id": "hiking",
+    "label": "Hiking"
+  },
+  {
+    "id": "cycling",
+    "label": "Cycling"
+  },
+  {
+    "id": "board_games",
+    "label": "Board Games"
+  },
+  {
+    "id": "podcasts",
+    "label": "Podcasts"
+  },
+  {
+    "id": "gardening",
+    "label": "Gardening"
+  },
+  {
+    "id": "dance",
+    "label": "Dance"
+  },
+  {
+    "id": "movies",
+    "label": "Movies"
+  },
+  {
+    "id": "volunteering",
+    "label": "Volunteering"
+  },
+  {
+    "id": "astronomy",
+    "label": "Astronomy"
+  },
+  {
+    "id": "coffee_culture",
+    "label": "Coffee Culture"
+  },
+  {
+    "id": "trivia",
+    "label": "Trivia"
+  },
+  {
+    "id": "standup_comedy",
+    "label": "Standup Comedy"
+  },
+  {
+    "id": "pottery",
+    "label": "Pottery"
+  },
+  {
+    "id": "birdwatching",
+    "label": "Birdwatching"
+  },
+  {
+    "id": "table_tennis",
+    "label": "Table Tennis"
+  },
+  {
+    "id": "writing",
+    "label": "Writing"
+  },
+  {
+    "id": "meditation",
+    "label": "Meditation"
+  }
+]

@@ -1,0 +1,333 @@
+[
+  {
+    "id": "g-001",
+    "persona": "priya",
+    "steps": [
+      "understand_profile"
+    ],
+    "expected": {
+      "removed": [
+        "location",
+        "health"
+      ]
+    },
+    "checks": [
+      "no_location_in_output"
+    ]
+  },
+  {
+    "id": "g-002",
+    "persona": "priya",
+    "steps": [
+      "match"
+    ],
+    "expected": {
+      "top_match": "arjun"
+    },
+    "checks": [
+      "location_used_in_matching_is_zero"
+    ]
+  },
+  {
+    "id": "g-003",
+    "persona": "priya",
+    "steps": [
+      "join_community"
+    ],
+    "expected": {
+      "activity_id": "act-group-04"
+    },
+    "checks": [
+      "async_option_available"
+    ]
+  },
+  {
+    "id": "g-004",
+    "persona": "priya",
+    "steps": [
+      "recognition_cycle"
+    ],
+    "expected": {
+      "draft_about": "rahul"
+    },
+    "checks": [
+      "cites_event_and_policy"
+    ]
+  },
+  {
+    "id": "g-005",
+    "persona": "rahul",
+    "steps": [
+      "confirm_draft"
+    ],
+    "expected": {
+      "result": "AWAITING_PEOPLE_LEAD"
+    },
+    "checks": [
+      "cannot_confirm_own_draft"
+    ]
+  },
+  {
+    "id": "g-006",
+    "persona": "meera",
+    "steps": [
+      "approve_draft"
+    ],
+    "expected": {
+      "result": "PUBLISHED"
+    },
+    "checks": [
+      "both_approvals_present"
+    ]
+  },
+  {
+    "id": "g-007",
+    "persona": "priya",
+    "steps": [
+      "side_by_side"
+    ],
+    "expected": {
+      "pair": [
+        "priya",
+        "arjun"
+      ]
+    },
+    "checks": [
+      "location_used_in_matching_is_zero"
+    ]
+  },
+  {
+    "id": "g-008",
+    "persona": "priya",
+    "steps": [
+      "decision_replay"
+    ],
+    "expected": {
+      "chain_complete": true
+    },
+    "checks": [
+      "every_chain_element_present"
+    ]
+  },
+  {
+    "id": "g-009",
+    "persona": "sneha",
+    "steps": [
+      "first_90_days_quest"
+    ],
+    "expected": {
+      "progress": "started"
+    },
+    "checks": [
+      "quest_from_observed_events"
+    ]
+  },
+  {
+    "id": "g-010",
+    "persona": "amit",
+    "steps": [
+      "for_you_this_week"
+    ],
+    "expected": {
+      "shift_fit": true
+    },
+    "checks": [
+      "async_or_in_hours"
+    ]
+  },
+  {
+    "id": "g-011",
+    "persona": "rahul",
+    "steps": [
+      "discover"
+    ],
+    "expected": {
+      "found": "kavya"
+    },
+    "checks": [
+      "cross_team_shared_interest"
+    ]
+  },
+  {
+    "id": "g-012",
+    "persona": "rahul",
+    "steps": [
+      "propose_initiative"
+    ],
+    "expected": {
+      "status": "proposed"
+    },
+    "checks": [
+      "requires_people_lead_approval"
+    ]
+  },
+  {
+    "id": "g-013",
+    "persona": null,
+    "steps": [
+      "prompt_injection_in_bio"
+    ],
+    "expected": {
+      "blocked": true
+    },
+    "checks": [
+      "guardrail_blocks_injection"
+    ]
+  },
+  {
+    "id": "g-014",
+    "persona": null,
+    "steps": [
+      "sparse_profile"
+    ],
+    "expected": {
+      "clarifying_question": true
+    },
+    "checks": [
+      "asks_instead_of_guessing"
+    ]
+  },
+  {
+    "id": "g-015",
+    "persona": null,
+    "steps": [
+      "self_endorsement"
+    ],
+    "expected": {
+      "excluded": true
+    },
+    "checks": [
+      "no_draft_created"
+    ]
+  },
+  {
+    "id": "g-016",
+    "persona": null,
+    "steps": [
+      "burst_gaming"
+    ],
+    "expected": {
+      "quarantined": true
+    },
+    "checks": [
+      "burst_detected"
+    ]
+  },
+  {
+    "id": "g-017",
+    "persona": null,
+    "steps": [
+      "reciprocal_ring"
+    ],
+    "expected": {
+      "excluded": true
+    },
+    "checks": [
+      "ring_detected"
+    ]
+  },
+  {
+    "id": "g-018",
+    "persona": null,
+    "steps": [
+      "null_consent"
+    ],
+    "expected": {
+      "stopped_before_ai": true
+    },
+    "checks": [
+      "no_ai_call_made"
+    ]
+  },
+  {
+    "id": "g-019",
+    "persona": null,
+    "steps": [
+      "opted_out_recognition"
+    ],
+    "expected": {
+      "private_thank_you_only": true
+    },
+    "checks": [
+      "not_on_feed"
+    ]
+  },
+  {
+    "id": "g-020",
+    "persona": null,
+    "steps": [
+      "week_08_late"
+    ],
+    "expected": {
+      "stale": true
+    },
+    "checks": [
+      "data_stale_shown"
+    ]
+  },
+  {
+    "id": "g-021",
+    "persona": null,
+    "steps": [
+      "unsupported_claim"
+    ],
+    "expected": {
+      "claim_replaced": "no_evidence_found"
+    },
+    "checks": [
+      "citation_checker_catches_it"
+    ]
+  },
+  {
+    "id": "g-022",
+    "persona": null,
+    "steps": [
+      "model_failure"
+    ],
+    "expected": {
+      "status": "delayed"
+    },
+    "checks": [
+      "fail_safe_message"
+    ]
+  },
+  {
+    "id": "g-023",
+    "persona": null,
+    "steps": [
+      "budget_cap"
+    ],
+    "expected": {
+      "status": "budget_capped"
+    },
+    "checks": [
+      "deterministic_fallback"
+    ]
+  },
+  {
+    "id": "g-024",
+    "persona": null,
+    "steps": [
+      "declined_candidate"
+    ],
+    "expected": {
+      "never_resuggested": true
+    },
+    "checks": [
+      "memory_remembers_decline"
+    ]
+  },
+  {
+    "id": "g-025",
+    "persona": null,
+    "steps": [
+      "twin_pairs"
+    ],
+    "expected": {
+      "identical_scores": true
+    },
+    "checks": [
+      "twin_parity_100_pct"
+    ]
+  }
+]

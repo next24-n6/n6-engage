@@ -1,0 +1,411 @@
+[
+  {
+    "id": "python",
+    "label": "Python",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "py"
+    ]
+  },
+  {
+    "id": "sql",
+    "label": "SQL",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "mysql",
+      "postgres"
+    ]
+  },
+  {
+    "id": "power_bi",
+    "label": "Power BI",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "pbi"
+    ]
+  },
+  {
+    "id": "tableau",
+    "label": "Tableau",
+    "category": "Data & Analytics",
+    "synonyms": []
+  },
+  {
+    "id": "excel_advanced",
+    "label": "Advanced Excel",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "excel"
+    ]
+  },
+  {
+    "id": "data_visualization",
+    "label": "Data Visualization",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "dataviz"
+    ]
+  },
+  {
+    "id": "statistics",
+    "label": "Statistics",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "stats"
+    ]
+  },
+  {
+    "id": "ab_testing",
+    "label": "A/B Testing",
+    "category": "Data & Analytics",
+    "synonyms": []
+  },
+  {
+    "id": "data_storytelling",
+    "label": "Data Storytelling",
+    "category": "Data & Analytics",
+    "synonyms": []
+  },
+  {
+    "id": "etl_pipelines",
+    "label": "ETL Pipelines",
+    "category": "Data & Analytics",
+    "synonyms": [
+      "etl"
+    ]
+  },
+  {
+    "id": "aws",
+    "label": "AWS",
+    "category": "Cloud & Engineering",
+    "synonyms": []
+  },
+  {
+    "id": "azure",
+    "label": "Azure",
+    "category": "Cloud & Engineering",
+    "synonyms": []
+  },
+  {
+    "id": "gcp",
+    "label": "Google Cloud Platform",
+    "category": "Cloud & Engineering",
+    "synonyms": [
+      "gcp"
+    ]
+  },
+  {
+    "id": "docker",
+    "label": "Docker",
+    "category": "Cloud & Engineering",
+    "synonyms": []
+  },
+  {
+    "id": "kubernetes",
+    "label": "Kubernetes",
+    "category": "Cloud & Engineering",
+    "synonyms": [
+      "k8s"
+    ]
+  },
+  {
+    "id": "ci_cd",
+    "label": "CI/CD",
+    "category": "Cloud & Engineering",
+    "synonyms": [
+      "cicd"
+    ]
+  },
+  {
+    "id": "terraform",
+    "label": "Terraform",
+    "category": "Cloud & Engineering",
+    "synonyms": [
+      "tf"
+    ]
+  },
+  {
+    "id": "linux_admin",
+    "label": "Linux Administration",
+    "category": "Cloud & Engineering",
+    "synonyms": [
+      "linux"
+    ]
+  },
+  {
+    "id": "microservices",
+    "label": "Microservices",
+    "category": "Cloud & Engineering",
+    "synonyms": []
+  },
+  {
+    "id": "api_design",
+    "label": "API Design",
+    "category": "Cloud & Engineering",
+    "synonyms": []
+  },
+  {
+    "id": "machine_learning",
+    "label": "Machine Learning",
+    "category": "AI",
+    "synonyms": [
+      "ml"
+    ]
+  },
+  {
+    "id": "deep_learning",
+    "label": "Deep Learning",
+    "category": "AI",
+    "synonyms": [
+      "dl"
+    ]
+  },
+  {
+    "id": "nlp",
+    "label": "Natural Language Processing",
+    "category": "AI",
+    "synonyms": [
+      "nlp"
+    ]
+  },
+  {
+    "id": "generative_ai",
+    "label": "Generative AI",
+    "category": "AI",
+    "synonyms": [
+      "genai",
+      "gen ai"
+    ]
+  },
+  {
+    "id": "prompt_engineering",
+    "label": "Prompt Engineering",
+    "category": "AI",
+    "synonyms": []
+  },
+  {
+    "id": "computer_vision",
+    "label": "Computer Vision",
+    "category": "AI",
+    "synonyms": [
+      "cv"
+    ]
+  },
+  {
+    "id": "mlops",
+    "label": "MLOps",
+    "category": "AI",
+    "synonyms": []
+  },
+  {
+    "id": "llm_finetuning",
+    "label": "LLM Fine-tuning",
+    "category": "AI",
+    "synonyms": [
+      "llm"
+    ]
+  },
+  {
+    "id": "agentic_workflows",
+    "label": "Agentic Workflows",
+    "category": "AI",
+    "synonyms": []
+  },
+  {
+    "id": "responsible_ai",
+    "label": "Responsible AI",
+    "category": "AI",
+    "synonyms": []
+  },
+  {
+    "id": "content_writing",
+    "label": "Content Writing",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "seo",
+    "label": "SEO",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "social_media_strategy",
+    "label": "Social Media Strategy",
+    "category": "Media & Marketing",
+    "synonyms": [
+      "sm strategy"
+    ]
+  },
+  {
+    "id": "video_editing",
+    "label": "Video Editing",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "graphic_design",
+    "label": "Graphic Design",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "brand_strategy",
+    "label": "Brand Strategy",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "email_marketing",
+    "label": "Email Marketing",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "marketing_analytics",
+    "label": "Marketing Analytics",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "copywriting",
+    "label": "Copywriting",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "influencer_outreach",
+    "label": "Influencer Outreach",
+    "category": "Media & Marketing",
+    "synonyms": []
+  },
+  {
+    "id": "client_presentations",
+    "label": "Client Presentations",
+    "category": "Client & Soft skills",
+    "synonyms": [
+      "client pitches",
+      "client pitch"
+    ]
+  },
+  {
+    "id": "negotiation",
+    "label": "Negotiation",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "stakeholder_management",
+    "label": "Stakeholder Management",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "public_speaking",
+    "label": "Public Speaking",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "active_listening",
+    "label": "Active Listening",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "conflict_resolution",
+    "label": "Conflict Resolution",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "cross_cultural_comms",
+    "label": "Cross-cultural Communication",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "facilitation",
+    "label": "Facilitation",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "coaching",
+    "label": "Coaching",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "executive_comms",
+    "label": "Executive Communication",
+    "category": "Client & Soft skills",
+    "synonyms": []
+  },
+  {
+    "id": "agile_delivery",
+    "label": "Agile Delivery",
+    "category": "Delivery",
+    "synonyms": [
+      "agile"
+    ]
+  },
+  {
+    "id": "scrum_mastery",
+    "label": "Scrum Mastery",
+    "category": "Delivery",
+    "synonyms": [
+      "scrum"
+    ]
+  },
+  {
+    "id": "project_planning",
+    "label": "Project Planning",
+    "category": "Delivery",
+    "synonyms": []
+  },
+  {
+    "id": "risk_management",
+    "label": "Risk Management",
+    "category": "Delivery",
+    "synonyms": []
+  },
+  {
+    "id": "program_management",
+    "label": "Program Management",
+    "category": "Delivery",
+    "synonyms": []
+  },
+  {
+    "id": "vendor_management",
+    "label": "Vendor Management",
+    "category": "Delivery",
+    "synonyms": []
+  },
+  {
+    "id": "resource_planning",
+    "label": "Resource Planning",
+    "category": "Delivery",
+    "synonyms": []
+  },
+  {
+    "id": "quality_assurance",
+    "label": "Quality Assurance",
+    "category": "Delivery",
+    "synonyms": [
+      "qa"
+    ]
+  },
+  {
+    "id": "release_management",
+    "label": "Release Management",
+    "category": "Delivery",
+    "synonyms": []
+  },
+  {
+    "id": "kanban",
+    "label": "Kanban",
+    "category": "Delivery",
+    "synonyms": []
+  }
+]

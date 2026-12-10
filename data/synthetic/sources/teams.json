@@ -1,0 +1,74 @@
+[
+  {
+    "team_id": "team-01",
+    "name": "Client Delivery - Retail",
+    "people_lead_id": "meera",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-02",
+    "name": "Client Delivery - BFSI",
+    "people_lead_id": "meera",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-03",
+    "name": "Data Platform",
+    "people_lead_id": "karan",
+    "ai_holdout": true
+  },
+  {
+    "team_id": "team-04",
+    "name": "Cloud Engineering",
+    "people_lead_id": "karan",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-05",
+    "name": "AI Products",
+    "people_lead_id": "fatima",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-06",
+    "name": "Applied ML",
+    "people_lead_id": "fatima",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-07",
+    "name": "Brand & Content",
+    "people_lead_id": "vikram",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-08",
+    "name": "Growth Marketing",
+    "people_lead_id": "vikram",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-09",
+    "name": "People Experience",
+    "people_lead_id": "ritu",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-10",
+    "name": "Program Management Office",
+    "people_lead_id": "ritu",
+    "ai_holdout": true
+  },
+  {
+    "team_id": "team-11",
+    "name": "Quality & Release",
+    "people_lead_id": "suresh",
+    "ai_holdout": false
+  },
+  {
+    "team_id": "team-12",
+    "name": "Client Delivery - Healthcare",
+    "people_lead_id": "suresh",
+    "ai_holdout": false
+  }
+]
